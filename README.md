@@ -32,12 +32,7 @@ A React Native (Expo Snack) app that transforms random Wikipedia articles into o
 
 ## Running
 
-This project is designed to run on [Expo Snack](https://snack.expo.dev/). Copy `App.tsx` into a new Snack, or run locally:
-
-```bash
-npx expo start
-```
-
+This project is designed to run on [Expo Snack](https://snack.expo.dev/). Copy `App.tsx` into a new Snack.
 ## Project Structure
 
 ```
