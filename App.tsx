@@ -1,13 +1,3 @@
-// ════════════════════════════════════════════════════════════════════════
-//  DELFOS MOBILE — Kinetic Digital Oracle
-// ════════════════════════════════════════════════════════════════════════
-//  A single-file React Native (Expo/Snack) app implementing:
-//    1. Wikipedia API integration (REST API — random article)
-//    2. Accelerometer shake detection (chaos → brake state machine)
-//    3. Firebase Authentication (email/password)
-//    4. Tab + Stack navigation
-// ════════════════════════════════════════════════════════════════════════
-
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import {
   StyleSheet,
@@ -30,14 +20,12 @@ import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import { Ionicons } from '@expo/vector-icons';
 import { Accelerometer } from 'expo-sensors';
-// Firebase Auth via REST API (SDK not compatible with Snack bundler)
 
 // ════════════════════════════════════════════════════════════════════════
 //  FIREBASE AUTH — REST API (identitytoolkit.googleapis.com)
 // ════════════════════════════════════════════════════════════════════════
-// NOTE: Firebase web API keys are designed to be public (client-side).
+
 // Security is enforced via Firebase Security Rules, not key secrecy.
-// See: https://firebase.google.com/docs/projects/api-keys
 const FB_KEY = 'AIzaSyAyB1LJIc8JNv2l_Wmi87EHhSA5k5i8ybA';
 const AUTH_EP = 'https://identitytoolkit.googleapis.com/v1/accounts';
 

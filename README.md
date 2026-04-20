@@ -48,7 +48,3 @@ npx expo start
 ├── assets/          # App icons and splash
 └── components/      # Expo default components
 ```
-
-## Security Note
-
-The Firebase API key in `App.tsx` is a **client-side web key** — it is [designed to be public](https://firebase.google.com/docs/projects/api-keys). Security is enforced via Firebase Security Rules, not key secrecy.
