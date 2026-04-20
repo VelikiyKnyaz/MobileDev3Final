@@ -1,4 +1,4 @@
-# Delfos Mobile — Kinetic Digital Oracle
+# Delfos Mobile app
 
 A React Native (Expo Snack) app that transforms random Wikipedia articles into oracle-like revelations, triggered by physically shaking the device.
 
